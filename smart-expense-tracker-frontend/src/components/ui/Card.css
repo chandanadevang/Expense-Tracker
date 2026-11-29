@@ -1,0 +1,14 @@
+/* src/components/ui/Card.css — green/black cyber theme */
+.card-glass {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6), var(--shadow-glow);
+  transition: var(--transition);
+}
+
+.card-glass:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 12px 36px rgba(0,0,0,0.7), var(--shadow-glow);
+}

@@ -1,0 +1,14 @@
+node_modules
+.env
+.env.local
+.env.*.local
+uploads
+*.log
+*.jpg
+*.jpeg
+*.png
+.DS_Store
+.claude
+.cursor
+.devin
+.env.example

@@ -1,0 +1,7 @@
+@import './Login.css';
+
+/* Register-specific overrides */
+.auth-select option {
+  background: var(--bg-input);
+  color: var(--text-main);
+}
